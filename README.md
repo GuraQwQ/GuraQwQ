@@ -23,14 +23,6 @@
 
 <br />
 
-## 海底
-
-<div align="center">
-
-<img src="./images/鲨鲨转圈.gif" width="120" alt="鲨鲨转圈" />
-<img src="./images/鲨鲨摇晃尾巴跳舞.gif" width="160" alt="鲨鲨摇晃尾巴跳舞" />
-
-<br />
 <br />
 
 <table>
