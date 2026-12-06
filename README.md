@@ -1,6 +1,6 @@
 <div align="center">
 
-# A！！！我是一只鲨鱼！
+# ！A！
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=GuraQwQ&style=for-the-badge&color=75D7FF&label=访" />
