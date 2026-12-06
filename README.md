@@ -1,6 +1,6 @@
 <div align="center">
 
-# ！A！
+# !A！
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=GuraQwQ&style=for-the-badge&color=75D7FF&label=访" />
@@ -49,7 +49,6 @@
 <div align="center">
 
 <p><strong>这里没有项目，只有鲨鱼。</strong></p>
-<p>今日状态：想到什么就做什么awa。</p>
 
 </div>
 
